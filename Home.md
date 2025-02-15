@@ -34,10 +34,10 @@ Welcome to the CS690-Project wiki!
 
 
 *** Functional and Non-Functional Requirements**
-> FR1: Symptoms Records
-> FR2: View history of symptoms occurrence
-> FR3: Track Medication Use
-> FR4: Get Appointment Reminders
-> NFR1: Accessibility
-> NFR2: Back Up of Data
-> NFR3: Data Security
+> > FR1: Symptoms Records
+> > FR2: View history of symptoms occurrence
+> > FR3: Track Medication Use
+> > FR4: Get Appointment Reminders
+> > NFR1: Accessibility
+> > NFR2: Back Up of Data
+> > NFR3: Data Security
