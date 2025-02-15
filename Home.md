@@ -9,7 +9,7 @@ Welcome to the CS690-Project wiki!
 
 ***Use Cases:**
 > UC1: Logging Symptoms
-> > FR1: Symptoms Records 
+> > [FR1: Symptoms Records](../../issues/1) 
 > > NFR1: Accessibility
 > > NFR2: Back Up of Data
 > > NFR3: Data Security
