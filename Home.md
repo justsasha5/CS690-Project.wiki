@@ -8,13 +8,36 @@ Welcome to the CS690-Project wiki!
 > > Support appointments tracking/ reminding tool
 
 *** Use Cases:**
-> 
+> UC1: Logging Symptoms
+> > FR1: Symptoms Records 
+> > NFR1: Accessibility
+> > NFR2: Back Up of Data
+> > NFR3: Data Security
+
+> UC2: Viewing Symptoms History
+> > FR2: View history of symptoms occurrence
+> > NFR1: Accessibility
+> > NFR2: Back Up of Data
+> > NFR3: Data Security
+
+> UC3: Tracking Medication
+> > FR3: Track Medication Use
+> > NFR1: Accessibility
+> > NFR2: Back Up of Data
+> > NFR3: Data Security
+
+> UC4: Reminders of Doctors' appointments
+> > FR4: Get Appointment Reminders
+> > NFR1: Accessibility
+> > NFR2: Back Up of Data
+> > NFR3: Data Security
+
 
 *** Functional and Non-Functional Requirements**
-> FR1: Get Appointment Reminders
-> FR2: Track Medication Use
-> FR3: View history of symptoms occurrence
-> FR4: Symptoms Records
-> NFR1:Data Security
+> FR1: Symptoms Records
+> FR2: View history of symptoms occurrence
+> FR3: Track Medication Use
+> FR4: Get Appointment Reminders
+> NFR1: Accessibility
 > NFR2: Back Up of Data
-> NFR3: Accessibility
+> NFR3: Data Security
