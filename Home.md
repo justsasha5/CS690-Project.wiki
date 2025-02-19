@@ -29,14 +29,14 @@ Evening
 
 Back home, Emily feels frustrated about her lack of organization. Her symptoms come and go, and she’s always too busy to keep track. “There has to be a simpler way to handle this,” she thinks, but the thought drifts away as she prepares dinner.
 
-***Business Requirements:**
+**Business Requirements:**
 > Emily is having difficulty keeping track of symptoms she experiences and medications she takes which results in struggling to provide requested health information such as "notes on any new symptoms" to the doctor upon visit.
 > Solution needs to be able to do the following:
 > > * Serve as tracking tool for symptoms and medication including details such as frequency and severity  
 > > * Allow viewing for previous symptoms history
 > > * Support appointments tracking/ reminding tool
 
-***Use Cases:**
+**Use Cases:**
 > UC1: Logging Symptoms
 
 > > [FR1: Symptoms Records](../issues/1) 
@@ -78,7 +78,7 @@ Back home, Emily feels frustrated about her lack of organization. Her symptoms c
 > > [NFR3: Data Security](../issues/7) 
 
 
-***Functional and Non-Functional Requirements**
+**Functional and Non-Functional Requirements**
 > > FR1: Symptoms Records
 > > FR2: View history of symptoms occurrence
 > > FR3: Track Medication Use
