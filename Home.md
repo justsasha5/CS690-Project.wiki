@@ -1,4 +1,4 @@
-***Scenario:**
+*** Scenario:**
 > A Day in the Life of Emily
 
 Morning
