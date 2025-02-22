@@ -6,8 +6,8 @@
 ![image](https://github.com/user-attachments/assets/bad56a2f-cadd-40c4-b29b-dda19f2d2b0a)
 
 
-
 ## UC3: Tracking Medication
+![image](https://github.com/user-attachments/assets/efec0d2e-078d-4587-9ad9-f158905a272a)
 
 
 ## UC4: Reminders of Doctors' appointments
