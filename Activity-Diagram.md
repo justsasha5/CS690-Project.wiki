@@ -1,8 +1,9 @@
 ## UC1: Logging Symptoms
-
+![image](https://github.com/user-attachments/assets/568ab19b-7377-4c94-8255-8014d4f93db4)
 
 
 ## UC2: Viewing Symptoms History
+![image](https://github.com/user-attachments/assets/bad56a2f-cadd-40c4-b29b-dda19f2d2b0a)
 
 
 
