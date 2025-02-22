@@ -11,3 +11,4 @@
 
 
 ## UC4: Reminders of Doctors' appointments
+![image](https://github.com/user-attachments/assets/036de454-f1ce-4e59-94ef-c66f19f669a9)
