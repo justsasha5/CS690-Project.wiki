@@ -88,5 +88,6 @@ Back home, Emily feels frustrated about her lack of organization. Her symptoms c
 > > NFR3: Data Security
 
 **Constraints:**
-> > Use dotnet version 8.
-> > Produce a console project as the user interface.
+> > Use dotnet version 8
+
+> > Produce a console project as the user interface
