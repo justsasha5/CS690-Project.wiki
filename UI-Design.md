@@ -24,3 +24,13 @@
 1. Display past medication taken in a chronological order
 2. Allow user to filter and search options by date range
 3. Upon selecting one of the records, it expands showing details
+
+## Calendar Screen
+1. User will be presented with two options of viewing upcoming appointments and logging new ones
+2. To log new appointment, user will be presented with field to select/ enter date and field to input details
+3. User can exit screen by clicking "X" in the top right corner
+
+### View Upcoming Appointments Screen
+1. Display upcoming appointments in a chronological order
+2. Allow user to filter and search by date range
+3. Upon selecting one of the records, it expands showing details
