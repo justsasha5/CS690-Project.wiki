@@ -20,7 +20,7 @@
 
 > > [1.2] Enter notes
 
-> [2] View history
+> [2] View history _~> upon clicking will present user with list ordered by date_
 
 > [3] "X"
 
