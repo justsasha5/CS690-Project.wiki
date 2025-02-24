@@ -10,14 +10,20 @@
 
 > [3] Calendar
 
-> [4] Exit
-
 3. Accept user input to navigate to the corresponding section.
 
 ## Symptom Screen
-1. User will be presented with two options of viewing history of past symptoms and logging new symptom
-2. To log new symptom, user will be presented with field to select/ enter date and field to input notes describing symptom
-3. User can exit screen by clicking "X" in the top right corner
+1. Display options:
+
+> [1] Log symptom
+> > Choose date
+> > Enter Notes
+
+> [2] View past symptoms
+
+> [3] "X"
+
+3. Accept user input.
 
 ### View Symptom History Screen
 1. Display past symptoms in a chronological order
