@@ -5,8 +5,11 @@
 
 2. Present options:
 > [1] Symptoms
+
 > [2] Medication
+
 > [3] Calendar
+
 > [4] Exit
 
 3. Accept user input to navigate to the corresponding section.
