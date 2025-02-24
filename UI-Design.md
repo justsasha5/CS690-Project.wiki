@@ -17,6 +17,7 @@
 
 > [1] Log symptom
 > > Choose date
+
 > > Enter Notes
 
 > [2] View past symptoms
