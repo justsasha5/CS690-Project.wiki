@@ -16,9 +16,9 @@
 1. Display options:
 
 > [1] Log symptom
-> > Choose date
+> > [1.1] Choose date
 
-> > Enter Notes
+> > [1.2] Enter Notes
 
 > [2] View past symptoms
 
