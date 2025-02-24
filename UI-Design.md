@@ -1,9 +1,15 @@
 # UI Design
 
 ## Main Screen
-1. At the top of the screen text welcoming user
-2. Display buttons for quick access to symptoms/ medication and calendar
-2. Upon clicking one of the three buttons presented, user will be directed to the next screen accordingly
+1. Show at the top of the screen text welcoming user
+
+2. Present options:
+> [1] Symptoms
+> [2] Medication
+> [3] Calendar
+> [4] Exit
+
+3. Accept user input to navigate to the corresponding section.
 
 ## Symptom Screen
 1. User will be presented with two options of viewing history of past symptoms and logging new symptom
