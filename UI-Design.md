@@ -20,16 +20,11 @@
 
 > > [1.2] Enter notes
 
-> [2] View history _~> upon clicking will present user with list ordered by date_
+> [2] View history _~> upon clicking will present user with list ordered by date, user can filter and search options by date range_
 
 > [3] "X"
 
 3. Accept user input.
-
-### View Symptom History Screen
-1. Display past symptoms in a chronological order
-2. Allow user to filter and search options by date range
-3. Upon selecting one of the records, it expands showing details
 
 ## Medication Screen
 1. User will be presented with two options of viewing history of medication taken and logging new medication
