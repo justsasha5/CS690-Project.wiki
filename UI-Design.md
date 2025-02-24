@@ -14,7 +14,6 @@
 
 ## Symptom Screen
 1. Display options:
-
 > [1] Log symptom _~> upon clicking after [1.1] & [1.2] are filled, will save the entry_
 > > [1.1] Choose date
 
@@ -24,24 +23,30 @@
 
 > [3] "X"
 
-3. Accept user input.
+2. Accept user input.
 
 ## Medication Screen
-1. User will be presented with two options of viewing history of medication taken and logging new medication
-2. To log new medication, user will be presented with field to select/ enter date and field to input description
-3. User can exit screen by clicking "X" in the top right corner
+1. Display options:
+> [1] Log medication _~> upon clicking after [1.1] & [1.2] are filled, will save the entry_
+> > [1.1] Choose date
 
-### View Medication History Screen
-1. Display past medication taken in a chronological order
-2. Allow user to filter and search options by date range
-3. Upon selecting one of the records, it expands showing details
+> > [1.2] Enter notes
+
+> [2] View history _~> upon clicking will present user with list ordered by date, user can filter and search options by date range_
+
+> [3] "X"
+
+2. Accept user input.
 
 ## Calendar Screen
-1. User will be presented with two options of viewing upcoming appointments and logging new ones
-2. To log new appointment, user will be presented with field to select/ enter date and field to input details
-3. User can exit screen by clicking "X" in the top right corner
+1. Display options:
+> [1] Log appointment _~> upon clicking after [1.1] & [1.2] are filled, will save the entry_
+> > [1.1] Choose date
 
-### View Upcoming Appointments Screen
-1. Display upcoming appointments in a chronological order
-2. Allow user to filter and search by date range
-3. Upon selecting one of the records, it expands showing details
+> > [1.2] Enter notes
+
+> [2] View upcoming appointments _~> upon clicking will present user with list ordered by date, user can filter and search options by date range_
+
+> [3] "X"
+
+2. Accept user input.
