@@ -15,12 +15,12 @@
 ## Symptom Screen
 1. Display options:
 
-> [1] Log symptom
+> [1] Log symptom _~> upon clicking after [1.1] & [1.2] are filled, will save the entry_
 > > [1.1] Choose date
 
-> > [1.2] Enter Notes
+> > [1.2] Enter notes
 
-> [2] View past symptoms
+> [2] View history
 
 > [3] "X"
 
