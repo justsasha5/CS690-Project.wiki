@@ -35,4 +35,12 @@
 
 > You can select #4 to exit to previous screen.
 
-* If option # 3 is selected you will see "Medication screen" with 4 options.
+* If option # 3 is selected you will see "Calendar" screen with 4 options.
+
+> Option #1 lets you see upcoming appointments if you logged any previously.
+
+> Option #2 allows you to log appointment, logic of how it works is same as in medication/ symptoms logging. 1st you enter details then you enter date in specific format that after logged you can access via " Upcoming appointments" option
+
+> Option #3 lets you delete previously entered appointments
+
+> Option #4 lets you exit to previous screen.
