@@ -30,3 +30,6 @@
 > You can select #2 to log symptom which will ask you to enter details in 1st field and once you do and hit enter, program will let you enter date in specific format.
 
 > You can select #3 to delete symptom. Upon clicking you will see history with all entries and program will allow you to enter appropriate number to delete the entry you want.
+
+![image](https://github.com/user-attachments/assets/0ba0eaf9-1d60-4ab5-bf6b-f1d8e9acf2f0)
+
