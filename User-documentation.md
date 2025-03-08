@@ -28,6 +28,7 @@
 
 
 > You can select #2 to log symptom which will ask you to enter details in 1st field and once you do, program will let you enter date in specific format.
+
 ![image](https://github.com/user-attachments/assets/7099a039-217a-480d-88c0-1c83e1727053)
 
 ![image](https://github.com/user-attachments/assets/8b9b9fe1-5fe8-4d42-b52d-d63b2fc6d3c9)
