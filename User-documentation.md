@@ -44,3 +44,5 @@
 > Option #3 lets you delete previously entered appointments
 
 > Option #4 lets you exit to previous screen.
+
+* * If option # 4 is selected you will exit the program.
