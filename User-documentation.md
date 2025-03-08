@@ -21,6 +21,7 @@
 
 > You can select #1 to view history. Note you will only have history if you have logged symptom before.
 > > If you have history entries you can select appropriate number beside that entry to view it fully in separate screen
+
 > > Or you can press any key to exit
 
 ![image](https://github.com/user-attachments/assets/5e06d48a-73a0-4800-92c1-fe4e399565fe)
