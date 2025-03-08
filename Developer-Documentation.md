@@ -24,7 +24,7 @@ The repository is protected so you can not directly commit to main branch. Pleas
 
 * Create a pull request
 
-# **Creating a release**
+# **Creating a release:**
 * Inside the solution directory:
 > Run dotnet publish
 
