@@ -1,8 +1,8 @@
-# Environment
-Create a .NET environment on [GitHub Codespaces](https://github.com/codespaces)
-On the command line, run git clone https://github.com/kellylougheed/CS690-Project
+# **Environment & Cloning**
+* Create a .NET environment on [GitHub Codespaces](https://github.com/codespaces)
+* Run git clone https://github.com/justsasha5/CS690-Project
 
-**# Testing:**
+# **Testing:**
 * In the command line, run cd FinalProject
 * Run the command: dotnet test
 
