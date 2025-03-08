@@ -14,3 +14,10 @@
 ![image](https://github.com/user-attachments/assets/e293169a-0ee4-4bc7-ab69-88e75ace2e3c)
 > Select one out of 4 options by entering the respective number of that option
 > It will direct you to next screen accordingly or exit application
+
+* If option # 1 is selected you will see "Symptoms screen" with 4 options.
+
+![image](https://github.com/user-attachments/assets/b38328a8-c016-42ca-aae6-3813a2c4d5f4)
+> You can select #1 to view history. Note you will only have history if you have logged symptom before.
+> > f
+> You can select #2 to log symptom which will ask you to enter details in 1st field and once you do, program will let you enter date in specific format.
