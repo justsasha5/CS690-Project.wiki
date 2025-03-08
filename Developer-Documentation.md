@@ -6,7 +6,7 @@ On the command line, run git clone https://github.com/kellylougheed/CS690-Projec
 * In the command line, run cd FinalProject
 * Run the command: dotnet test
 
-**# Running:**
+# **Running:**
 * On the command line, change directory running the following commands in order:
 > cd FinalProject
 
