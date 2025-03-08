@@ -1,4 +1,4 @@
-# **Environment & Cloning**
+# **Environment & Cloning:**
 * Create a .NET environment on [GitHub Codespaces](https://github.com/codespaces)
 * Run git clone https://github.com/justsasha5/CS690-Project
 
