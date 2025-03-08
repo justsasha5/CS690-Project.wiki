@@ -8,8 +8,10 @@ On the command line, run git clone https://github.com/kellylougheed/CS690-Projec
 
 **# Running:**
 * On the command line, change directory running the following commands in order:
-> > cd FinalProject
-> > cd FinalPr
+> cd FinalProject
+
+> cd FinalPr
+
 * The run: dotnet run
 
 Developing the application
