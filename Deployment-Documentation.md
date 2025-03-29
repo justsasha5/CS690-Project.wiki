@@ -7,7 +7,6 @@
 
 > Unzip in your local
 
-> Note: Make sure you have Spectre.Console package installed 
 
 * Running the application: 
 > Install dotnet runtime .NET Runtime
@@ -15,3 +14,5 @@
 > Go into the directory where you unzipped above mentioned zip file
 
 > Run command in terminal: dotnet FinalPr.dll
+
+> Note: Make sure you have Spectre.Console package installed 
