@@ -3,9 +3,11 @@
 * Download the executable:
 > Go to the latest release at https://github.com/justsasha5/CS690-Project/releases
 
-> Download the corresponding FinalProject.zip file
+> Download the corresponding latest version of FinalProject.zip file
 
 > Unzip in your local
+
+> Note: Make sure you have Spectre.Console package installed 
 
 * Running the application: 
 > Install dotnet runtime .NET Runtime
